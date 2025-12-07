@@ -1,0 +1,290 @@
+/* ================================================= */
+/* 🎯 SELETORES BÁSICOS: O Alvo da Estilização */
+/* ================================================= */
+
+/*
+  SELETOR DE TIPO (p): Seleciona TODOS os parágrafos <p>.
+*/
+p {
+  /*
+    font-size: Define o tamanho das letras.
+    VALORES COMUNS: 'medium', 'large', 'x-large', 'xx-large',
+    UNIDADES: 'px' (pixels), 'em', 'rem', '%' (percentual).
+  */
+  font-size: 18px;
+
+  /*
+    text-align: Define o alinhamento horizontal do texto.
+    TODOS OS VALORES POSSÍVEIS: 'left', 'right', 'center', 'justify', 'start', 'end'.
+  */
+  text-align: center;
+  
+  /*
+    color: Define a cor do texto. 
+    VALORES COMUNS: Nomes de cores ('red', 'blue'), Hexadecimal ('#FF0000'),
+    RGB ('rgb(255, 0, 0)'), RGBA ('rgba(255, 0, 0, 0.5)'), HSL, HSLA.
+  */
+  color: #FF0000;
+}
+
+/*
+  SELETOR DE CLASSE (.destaque): Seleciona elementos com class="destaque".
+*/
+.destaque {
+  /*
+    font-family: Define a lista de fontes. 
+    VALORES COMUNS: Nomes de fontes ('Roboto', 'Times New Roman'), Famílias genéricas ('serif', 'sans-serif', 'monospace').
+  */
+  font-family: Arial, sans-serif;
+
+  /*
+    font-weight: Define a grossura da fonte.
+    VALORES COMUNS: 'normal', 'bold', 'lighter', 'bolder', NÚMEROS (100 a 900, ex: 300 Light, 700 Bold).
+  */
+  font-weight: bold;
+
+  /*
+    font-variant: Controla variações de fontes específicas.
+    No small-caps as letras minúsculas são convertidas em letras maiúsculas, mas em um tamanho reduzido e
+    as que já estão maiúsculas mantém.
+    VALORES COMUNS: 'normal', 'small-caps'.
+  */
+  font-variant: small-caps;
+
+  /*
+    text-decoration: Adiciona linhas decorativas.
+    VALORES COMUNS: 'none', 'underline', 'overline', 'line-through'.
+    PROPRIEDADE ABREVIADA (SHORTHAND): Pode incluir cor, estilo e espessura da linha.
+  */
+  text-decoration: underline;
+
+  /*
+    text-transform: Controla a capitalização do texto.
+    Valor aplicado: 'uppercase' (tudo maiúsculo).
+    VALORES COMUNS: 'none', 'uppercase', 'lowercase', 'capitalize' (Primeira letra de cada palavra maiúscula).
+  */
+  text-transform: uppercase;
+  
+  /*
+    background-color: Define a cor de fundo. 
+    VALORES COMUNS: Nomes de cores, Hexadecimal, RGB, RGBA, HSL, HSLA, 'transparent'.
+  */
+  background-color: rgb(255, 255, 0);
+}
+
+/*
+  SELETOR DE ID (#recuo-especial): Seleciona o elemento ÚNICO com id="recuo-especial".
+*/
+#recuo-especial {
+  /*
+    font-style: Define o estilo da fonte. 
+    VALORES COMUNS: 'normal', 'italic', 'oblique' (inclinado).
+  */
+  font-style: italic;
+
+  /*
+    text-indent: Especifica o recuo APENAS da primeira linha. 
+    VALORES COMUNS: UNIDADES ('px', 'em', 'rem'), '%' (percentual).
+  */
+  text-indent: 30px;
+}
+
+/*
+  Seletor de TIPO (h1): Define estilos para todos os títulos <h1>.
+*/
+h1 {
+  color: #0000FF; 
+}
+
+h2{
+  /*
+    (Propriedades originais do h2 mantidas como referência)
+    Outras propriedades importantes:
+    line-height: Espaçamento entre linhas (ex: 1.5).
+    letter-spacing: Espaçamento entre caracteres (ex: 2px).
+  */ 
+}
+
+
+/* ================================================= */
+/* Layout, Unidades e Efeitos */
+/* ================================================= */
+
+/* --- 1. FLEXBOX (display: flex) --- */
+
+.container-flex {
+  /*
+    display: flex: Transforma o contêiner em um Flex Container.
+    VALORES IMPORTANTES:
+
+    'block' (O elemento ocupa toda a largura disponível e cria uma nova linha antes e depois dele. Aceita width, height, margin e padding. 
+    É o comportamento padrão de elementos como <h1>, <p>, <div>, e <ul>).
+
+    'inline' (O elemento ocupa apenas a largura necessária para seu conteúdo e não cria uma nova linha. Permite que outros elementos (inline ou inline-block) 
+    fiquem ao seu lado, na mesma linha. Ignora width, height, margin e padding verticais (top/bottom), aceita apenas margin e padding horizontais (left/right).
+    É o comportamento padrão de elementos como <a>, <span> e <strong>).
+
+    'inline-block' (Combina as melhores características dos dois anteriores. O elemento ocupa apenas a largura do seu conteúdo (como inline), mas aceita todas as 
+    propriedades de dimensão (como block). Ele permite que outros elementos fiquem ao seu lado na mesma linha. Aceita width, height, margin e padding em todos os lados).
+    
+    'flex' (Transforma o elemento em um Contêiner Flex (Flex Container). Os elementos filhos dentro dele (Flex Items) são organizados usando o Flexbox 
+    (um sistema de layout unidimensional). Layout: Controlado por propriedades como justify-content (alinhamento principal) e align-items (alinhamento cruzado)).
+    
+    'inline-flex' (O elemento se comporta como um inline-block em relação aos seus vizinhos (não força nova linha), mas seus filhos internos são organizados usando o sistema Flexbox).
+    
+    'grid' (Transforma o elemento em um Contêiner de Grade (Grid Container). Os elementos filhos dentro dele são organizados usando o Grid Layout (um sistema de 
+    layout bidimensional de linhas e colunas). Layout: Controlado por propriedades como grid-template-columns e grid-template-rows).
+    
+    'none' (O elemento é completamente removido do documento. Ele não é renderizado na tela e não ocupa espaço no layout, como se nunca tivesse existido).
+  */
+  display: flex;
+  height: 200px; 
+  border: 2px solid blue;
+  
+  /*
+    justify-content: Alinhamento no EIXO PRINCIPAL.
+    VALORES COMUNS: 'flex-start', 'flex-end', 'center', 'space-between' (distribui o espaço entre os itens), 'space-around', 'space-evenly'.
+  */
+  justify-content: center; 
+  
+  /*
+    align-items: Alinhamento no EIXO CRUZADO.
+    VALORES COMUNS: 'flex-start', 'flex-end', 'center', 'stretch' (padrão), 'baseline'.
+  */
+  align-items: center;
+
+  /*
+    flex-direction: Define a direção do Eixo Principal.
+    VALORES COMUNS: 'row' (padrão, horizontal), 'row-reverse', 'column' (vertical), 'column-reverse'.
+  */
+  flex-direction: row; 
+
+  /*
+    flex-wrap: Define se os itens devem quebrar a linha.
+    VALORES COMUNS: 'nowrap' (padrão, força todos em 1 linha), 'wrap' (quebra para a próxima linha), 'wrap-reverse'.
+  */
+  flex-wrap: wrap; 
+}
+
+.item-flex {
+  padding: 20px;
+  background-color: lightblue;
+  
+  /* flex-grow: Fator de crescimento do item em relação aos outros (0 é o padrão). 
+    VALORES: Números inteiros (ex: 1, 2, 3...). 
+  */
+  flex-grow: 0;
+}
+
+/* --- 2. GRID LAYOUT (display: grid) --- */
+
+.container-grid {
+  /* display: grid: Transforma o contêiner em um Grid Container. */
+  display: grid;
+  
+  /*
+    grid-template-columns: Define a estrutura das colunas.
+    VALORES COMUNS: 'px', '%', 'em', 'rem', 'fr' (frações), 'auto', 'repeat()', 'minmax()'.
+  */
+  grid-template-columns: 1fr 1fr 1fr; 
+  
+  /*
+    gap: Define o espaçamento (gaps) entre as células. (Shorthand para row-gap e column-gap).
+    VALORES: UNIDADES ('px', 'rem', etc.).
+  */
+  gap: 20px;
+  padding: 20px;
+  border: 2px solid green;
+}
+
+.card {
+  background-color: lightgreen;
+  padding: 15px;
+  text-align: center;
+  
+  /*
+    grid-column: Define em qual linha de coluna o item começa e termina.
+    VALORES COMUNS: Números (ex: 1 / 3), 'span' (ex: span 2).
+  */
+  grid-column: auto; 
+}
+
+/* --- 3. UNIDADES RELATIVAS (rem e vw) --- */
+
+html {
+  /* Unidade base para rem */
+  font-size: 16px; 
+}
+
+.unidade-relativa {
+  /* UNIDADES DE TAMANHO MAIS COMUNS: 
+     ABSOLUTAS: 'px' (pixels)
+     RELATIVAS (Melhores para responsividade): 
+     'em' (relativo ao font-size do elemento pai), 
+     'rem' (relativo ao font-size do elemento raiz - html),
+     '%' (percentual do elemento pai), 
+     'vw' (Viewport Width), 'vh' (Viewport Height)
+  */
+  font-size: 2rem; 
+  width: 80vw;
+  background-color: #eee;
+  margin: 2rem auto;
+}
+
+/* --- 4. TRANSIÇÕES E PSEUDO-CLASSES (:hover) --- */
+
+.botao-animado {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  
+  /*
+    transition: Define a transição suave.
+    VALORES DA PROPRIEDADE: 'all', nome da propriedade ('background-color', 'transform'), 'time' (s ou ms), 'timing-function'.
+    VALORES COMUNS DE TIMING-FUNCTION: 'ease' (padrão), 'linear', 'ease-in', 'ease-out', 'ease-in-out', 'cubic-bezier()'.
+  */
+  transition: all 0.3s ease-in-out;
+}
+
+/* :hover: Pseudo-classe de estado */
+.botao-animado:hover {
+  background-color: #0056b3; 
+  
+  /*
+    transform: Aplica transformações.
+    VALORES COMUNS: 'translate()' (move), 'rotate()' (gira), 'scale()' (redimensiona), 'skew()' (inclina), funções 3D.
+  */
+  transform: scale(1.1); 
+}
+
+/*
+  OUTRAS PSEUDO-CLASSES IMPORTANTES: 
+  :focus (quando o elemento está focado, ex: inputs), 
+  :active (durante o clique), 
+  :nth-child() (seleciona filhos pela ordem).
+*/
+
+
+/* ================================================= */
+/* 📱 DESIGN RESPONSIVO: MEDIA QUERIES */
+/* ================================================= */
+
+/*
+  @media: Aplica estilos baseados nas características do dispositivo.
+  VALORES DE CARACTERÍSTICAS (TIPOS): 'screen', 'print', 'all'.
+  VALORES DE CONDIÇÕES: 'max-width', 'min-width', 'orientation' ('landscape', 'portrait').
+*/
+@media (max-width: 600px) {
+  
+  /* Adaptação do Container Grid para Mobile */
+  .container-grid {
+    grid-template-columns: 1fr; 
+  }
+
+  /* Adaptação da Unidade Relativa para Mobile */
+  .unidade-relativa {
+    width: 95vw;
+  }
+}
