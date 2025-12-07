@@ -1,0 +1,143 @@
+/* Global */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    background-color: #f0f0f0; /* Fundo cinza claro */
+    margin: 0;
+    padding: 2% 0; 
+}
+
+main {
+    width: 60%;
+    margin: 20px auto; /* Centraliza o 'main' */
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 10px; 
+    overflow: auto; 
+}
+
+h1, h2, h3 {
+    color: #005cbf; /* Cor azul nos títulos */
+}
+
+/* links */
+a {
+    color: #005cbf;
+    text-decoration: none;
+}
+
+/* PSEUDO-CLASSE */
+a:hover {
+    color: #003b7a;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+    color: #555;
+    font-size: 0.9em;
+}
+
+/* Cabeçalho e Nav*/
+header {
+    text-align: center;
+    padding: 10px;
+    background-color: #f0f0f0; /* Mesmo fundo do body */
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav ul {
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px; /* Espaçamento entre os itens do menu */
+}
+
+/* index.html */
+.profile-pic {
+    border: 3px solid #005cbf; /* Borda azul */
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* experiencia.html */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+/* Aplicar a regra pra essas tags */
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.link-voltar {
+    margin-top: 20px;
+}
+
+/* contato.html  */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group label.radio-label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 10px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: 95%; /* 95% para evitar overflow */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px; /* Arredondado para combinar com o 'main' */
+}
+
+.form-group fieldset {
+    border: 1px solid #ccc;
+    border-radius: 5px; /* Arredondado */
+    padding: 10px;
+}
+
+.form-group button {
+    background-color: #005cbf;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px; /* Arredondado */
+    cursor: pointer;
+}
+
+.form-group button:hover {
+    background-color: #003b7a;
+}

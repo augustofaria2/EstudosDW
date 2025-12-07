@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo do Francisco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Formulário de Contato</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="experiencia.html">Experiência (Detalhes)</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Entre em Contato</h2>
+            <p>Preencha o formulário abaixo para enviar uma mensagem.</p>
+
+            <form action="#" method="post" class="contact-form">
+                
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome_usuario" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email_usuario" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone_usuario" placeholder="(99) 99999-9999">
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Você é um recrutador?</legend>
+                    
+                    <input type="radio" id="recrutador_sim" name="recrutador" value="sim">
+                    <label for="recrutador_sim" class="radio-label">Sim</label>
+                    
+                    <input type="radio" id="recrutador_nao" name="recrutador" value="nao">
+                    <label for="recrutador_nao" class="radio-label">Não</label>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem_usuario" rows="5"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit">Enviar Mensagem</button>
+                </div>
+            </form>
+
+            <div class="link-voltar">
+                <a href="index.html">Voltar à página principal</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Francisco. Todos os direitos reservados.</p>
+
+        <p>
+            <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                <img style="border:0;width:88px;height:31px"
+                    src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                    alt="CSS válido!" />
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
