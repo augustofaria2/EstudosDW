@@ -15,19 +15,7 @@ nav{
     padding: 15px;
 }
 
-#TelaLogin{
-    margin-left: auto;
-    margin-right: 25px;
-}
-
-h1{
-    color: black;
-    font-size: 100px;
-    text-align: center;
-    font-family: 'Times New Roman', Times, serif;
-}
-
-a{
+nav a{
     font-size: 16px;
     color: aliceblue;
     font-family: Arial, Helvetica, sans-serif;
@@ -38,8 +26,20 @@ a{
     margin: 0 10px;
 }
 
-a:hover{
+nav a:hover{
     background-color: RGBA(255, 255, 255, 0.7);
+}
+
+#TelaLogin{
+    margin-left: auto;
+    margin-right: 25px;
+}
+
+h1{
+    color: black;
+    font-size: 100px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
 }
 
 p{
@@ -155,4 +155,53 @@ input[type="submit"] {
 
 input[type="submit"]:hover {
     background-color: #d4d4d4;
+}
+
+/* Tela Média (Máximo 1000px) - */
+
+@media (max-width: 1000px) {
+    .item-card {
+        width: 100%; 
+    }
+}
+
+/* Tela Pequena (Máximo 535px) */
+   
+@media (max-width: 535px) {
+    
+    nav {
+        flex-direction: column; 
+        align-items: stretch;   
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 5px 0;      
+        text-align: center; 
+        width: auto;        
+        display: block;    
+    }
+
+    #TelaLogin {
+        margin-left: 0; 
+        margin-right: 0; 
+    }
+
+    h1 {
+        font-size: 35px; 
+        margin-top: 20px;
+    }
+
+    .item-card {
+        flex-direction: column;
+        width: 100%;            
+        align-items: center;    
+    }
+
+    .imagens {
+        width: 100%;            
+        max-width: 300px;      
+        margin-right: 0;       
+        margin-bottom: 15px;    
+    }
 }
