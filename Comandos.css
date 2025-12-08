@@ -154,21 +154,41 @@ h2{
   align-items: center;
 
   /*
+    align-content: Alinhamento/Distribuição de espaço entre as LINHAS
+    (funciona apenas quando flex-wrap: wrap está ativo e há espaço extra no eixo cruzado).
+    
+    VALORES COMUNS: 'stretch' (padrão), 'flex-start', 'flex-end', 'center',
+    'space-between' (distribui o espaço entre as linhas), 'space-around', 'space-evenly'.
+  */
+  align-content: stretch; 
+
+  /*
     flex-direction: Define a direção do Eixo Principal.
-    VALORES COMUNS: 'row' (padrão, horizontal), 'row-reverse', 'column' (vertical), 'column-reverse'.
+    VALORES COMUNS: 'row' (padrão, horizontal), 'row-reverse' (inverte a ordem), 'column' (vertical), 'column-reverse' (inverte a ordem).
   */
   flex-direction: row; 
 
   /*
     flex-wrap: Define se os itens devem quebrar a linha.
-    VALORES COMUNS: 'nowrap' (padrão, força todos em 1 linha), 'wrap' (quebra para a próxima linha), 'wrap-reverse'.
+    VALORES COMUNS: 'nowrap' (padrão, força todos em 1 linha, então não adianta aumentar a largura das divs pois o flexbox mantém no limite pra não ter quebra de linha), 
+    'wrap' (quebra para a próxima linha), 'wrap-reverse'.
   */
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
 }
 
 .item-flex {
   padding: 20px;
   background-color: lightblue;
+
+  /*
+    flex-basis: Define o tamanho inicial preferencial do item flexível (no Eixo Principal --largura ou altura, depende se for row ou column).
+    Este tamanho é definido antes de flex-grow ou flex-shrink serem aplicados.
+    TEM PREFERÊNCIA sobre width/height do item (a menos que o valor seja 'auto').
+    
+    VALORES COMUNS: 'auto' (usa o valor de width/height ou o tamanho do conteúdo), 'content' (tamanho do conteúdo),
+    UNIDADES de tamanho (ex: '20%', '150px', '0', '10rem').
+  */
+  flex-basis: 150px;
   
   /* flex-grow: Fator de crescimento do item em relação aos outros (0 é o padrão). 
     VALORES: Números inteiros (ex: 1, 2, 3...). 

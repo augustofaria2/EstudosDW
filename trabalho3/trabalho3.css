@@ -1,0 +1,158 @@
+body{
+    background-color: aliceblue;
+    border: 2px solid rgb(109, 109, 109);
+    margin: auto;
+    display: flex; 
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav{
+    background-color: black;
+    display: flex;
+    align-content: flex-start;
+    align-items: center;
+    padding: 15px;
+}
+
+#TelaLogin{
+    margin-left: auto;
+    margin-right: 25px;
+}
+
+h1{
+    color: black;
+    font-size: 100px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+a{
+    font-size: 16px;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    background-color: RGBA(255, 255, 255, .3);
+    border: 1px solid white;
+    padding: 5px;
+    margin: 0 10px;
+}
+
+a:hover{
+    background-color: RGBA(255, 255, 255, 0.7);
+}
+
+p{
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+    margin-top: 30px;
+    width: 350px;
+    color: rgb(255, 255, 255);
+}
+
+.flexbox{
+    display: flex;
+    align-content: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+.item-card{
+    background-color: darkgray;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 0 10px 0 20px;
+    margin: 20px;
+    width: 800px;
+    box-shadow: 3px 4px 8px 4px rgba(0, 0, 0, 0.5);
+}
+
+.imagens{
+    width: 350px;
+    height: 300px;
+    margin: 30px;
+    box-shadow: 3px 4px 8px 4px rgba(0, 0, 0, 0.5);
+}
+
+footer{
+    background-color: #111;
+    padding: 10px;
+}
+
+.P-footer{
+    color: #ccc;
+    font-size: 16px;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    width: auto;
+    margin: 0;
+}
+
+.Main-Login {
+    flex-grow: 1;
+    display: flex;              
+    justify-content: center;    
+    align-items: center;        
+    padding: 20px;             
+}
+
+form {
+    background-color: white;    
+    width: 100%;                
+    max-width: 400px;           
+    padding: 30px;              
+    border-radius: 10px;        
+    box-shadow: 3px 4px 7px 4px rgba(0, 0, 0, 0.5);
+    text-align: left;          
+}
+
+legend {
+    font-size: 24px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center; 
+    width: 100%;        
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+fieldset{
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+input, label {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+label{
+    margin-bottom: .35em;
+}
+
+input[type="submit"] {
+    background-color: #e6e6e6;
+    color: #333;
+    border: 1px solid #a1a1a1;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #d4d4d4;
+}
